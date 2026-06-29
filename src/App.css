@@ -1,0 +1,46 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: blue;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.counter-card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 40rem;
+  max-height: 25rem;
+}
+
+button {
+  font-size: 1rem;
+  min-width: 10rem;
+  min-height: 5rem;
+  background-color: yellow;
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+button:hover {
+  background-color: yellowgreen;
+}
+
+.title {
+  text-align: center;
+}
